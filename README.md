@@ -21,8 +21,9 @@ Play **Super Nintendo (SNES)** games on your **Samsung Smart TV**. A self-contai
 
 ## ▶️ Demo
 
-<!-- TODO: cole aqui o link do vídeo de demonstração no YouTube. Ex.: [Watch the 60s demo](https://youtu.be/SEU_VIDEO) -->
-_Demo video coming soon._
+[![Watch the SNES emulator running on a Samsung Smart TV](https://img.youtube.com/vi/onReQFkMiK4/hqdefault.jpg)](https://www.youtube.com/watch?v=onReQFkMiK4)
+
+Super Nintendo games running at full speed on a Samsung Smart TV, launched from the lilauncher home screen.
 
 ## Why this exists
 
